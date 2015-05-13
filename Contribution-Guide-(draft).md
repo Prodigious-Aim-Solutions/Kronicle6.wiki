@@ -13,10 +13,11 @@ The following steps are necessary to contribute to the project:
 ## Working Issue
 
 1. Fork repo.
-2. Create feature or bug fix branch.
-3. Add all applicable test case in /tests.
+2. Clone a local copy of the repo
+3. Create feature or bug fix branch.
+4. Add all applicable test case in /tests.
  - If simply adding/improving documentation tests not requried.
-4. Add code for passing test.
-5. Document code and run docco against files. (no pull request will be considered without proper documentation)
-6. Create pull request (pull request must pass tests)
-7. Pull requests will be merged by admins, Thanks for the help :)
+5. Add code for passing test.
+6. Document code and run docco against files. (no pull request will be considered without proper documentation)
+7. Create pull request (pull request must pass tests)
+8. Pull requests will be merged by admins, Thanks for the help :)
